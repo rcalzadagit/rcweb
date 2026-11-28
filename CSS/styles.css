@@ -82,10 +82,14 @@ margin-top: 20px;
 
 
 .my-menu {
-  background-color: #282c2c;
+  background-color: #122e35;
   color: #ffffff;
-  font-family: "Montserrat-Light";
-  font-size: 1.5rem;
+  font-family: "Montserrat", sans-serif;
+  font-size: 1.25rem;
+}
+
+.ml-auto {
+  margin-left: auto !important;
 }
 
 .bg-body-tertiary {
@@ -119,6 +123,18 @@ margin-top: 20px;
   padding: 2% 10%;
 }
 
+.carousel-item {
+  padding: 2% 10%;
+  /* background-color: #00bcd4; */
+  background-color: #122e35;
+  /* background-color: #162232; */
+  color: #fff;
+  text-align: center;
+  font-size: 1.5rem;
+  /* height: 200px;*/
+  height: auto;
+}
+
 .page-item{
   padding-bottom: 100px;
 }
@@ -133,7 +149,6 @@ padding-bottom: 50px;
 }
 .cta-link:hover {
   text-decoration: underline;
-
   text-decoration-color: #ff5722;
 }
 
@@ -144,14 +159,6 @@ padding-bottom: 50px;
   padding: 10px 0;
 }
 
-
-
-/* Simplyfied with big heading class */
-/* .cta-heading {
-  font-family: "Montseratt-Black";
-  font-size: 3.5rem;
-  line-height: 1.5;
-} */
 
 .social-icons {
 margin: 20px 10px;
@@ -204,7 +211,7 @@ margin: 20px 10px;
     justify-content: center;
   }
 }
-/* End of Gemini's CSS for the footer section */
+/* End of Gemini's CSS for Mobile the footer section */
 
 /* Original @media styles for responsiveness is at 1028px */
 /* CCS for screens below or equal to 1028px wide */
@@ -276,8 +283,6 @@ margin: 20px 10px;
 }
 
 
-
-
   /* Title section */
 
 #title2 {
@@ -331,22 +336,13 @@ margin: 20px 10px;
   background-attachment: fixed;
 }
 
-/* Original */
-
- /* background-color: #00bcd4;
-  background-color: #081d5e;
-  color: #fff;
-  text-align: left;
-*/
-
 #title .container-fluid {
   padding: 3% 15% 7%;
 }
 
-
 /* Sample image Transition effect on hover */
 .press-image:hover {
-  transition: 1s ease-out;
+transition: 1s ease-out;
 transform: scale(2.5, 2.5);
 }
 
@@ -376,7 +372,7 @@ transform: scale(2.5, 2.5);
 /* Title Image */
 .title-image {
   border-radius: 5%;
-  width: 55%;
+  width: 65%;
   border-style: double;
   margin-bottom: 20px;
   margin-top: 20px;
@@ -453,6 +449,14 @@ transform: scale(2.5, 2.5);
   padding: 0 18px;
 }
 
+.dropdown-menu, .dropdown-item {
+  font-size: 1.5rem;
+  color: #fff;
+  font-family: "Montserrat-Light";
+  text-align: center;
+  background-color: #122e35;
+}
+
 .nav-link {
   font-size: 1.5rem;
  color: rgb(255, 255, 255);
@@ -527,12 +531,10 @@ transform: scale(2.5, 2.5);
 }
 
 /* Testimonial Section */
-#testimonials {
+  /* background-color: #00bcd4; */
 
-  background-color: #00bcd4;
-  color: #fff;
 
-}
+
 
 .testimonial-image {
   width: 15%;
@@ -540,8 +542,6 @@ transform: scale(2.5, 2.5);
   border-style: double;
   margin: 20px;
 }
-
-
 
 /* Pricing section */
 #pricing {
@@ -564,29 +564,14 @@ transform: scale(2.5, 2.5);
 
 
 
-/* .portfolio-img{
-  width:
-} */
-/* .container{
-  display: flex;
-  flex-direction: row;
-  align-items: stretch;
-  justify-content: center;
-
-}
-
-.box{
-  width: 250px;
-  height: 250px;
-  padding: 15%
-
-} */
 /* Footer css recommended by Gemini */
 .site-footer {
   background-color: #111827;
   color: #d1d5db;
   padding: 3rem 1.5rem;
-  font-family: system-ui, -apple-system, sans-serif;
+  /* font-family: system-ui, -apple-system, sans-serif; */
+font-family: "Montserrat", sans-serif;
+
 }
 
 .footer-container {
@@ -607,6 +592,14 @@ text-align: center; /* Centers h3, h4, p, and li text inside every column */
   flex: 2 1 260px;        /* Gives the brand/bio column extra breathing room */
 }
 
+/* Override specifically for the h3 inside .footer-brand */
+.footer-brand h3, h4 {
+  font-family: "Monstserrat-sanserif", sans-serif;
+  font-weight: normal; /* Prevents the browser from faux-bolding a non-bold font file */
+}
+
+
+
 .footer-col h3,
 .footer-col h4 {
   color: #ffffff;
@@ -615,11 +608,7 @@ margin: 0 0 0.5rem; /* Reduced from 1rem */
   text-align: center; /* Centers h3 and h4 text inside every column */
 }
 
-/* .footer-col ul {
-  list-style: none;
-  padding: 0;
-  margin: 0;
-} */
+
 .footer-col ul {
   list-style: none;
   padding: 0;
@@ -634,9 +623,6 @@ margin: 0 0 0.5rem; /* Reduced from 1rem */
   margin-bottom: 0.5rem; /* Adjusted for better spacing */
   line-height: 1.0; /* Improves readability */
 }
-
-
-
 
 /* Remove extra space after the very last link in each list */
 .footer-col li:last-child {
