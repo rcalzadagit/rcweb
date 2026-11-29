@@ -124,14 +124,11 @@ margin-top: 20px;
 }
 
 .carousel-item {
-  padding: 2% 10%;
-  /* background-color: #00bcd4; */
+  padding:5% 10%;
   background-color: #122e35;
-  /* background-color: #162232; */
   color: #fff;
   text-align: center;
   font-size: 1.5rem;
-  /* height: 200px;*/
   height: auto;
 }
 
@@ -498,8 +495,8 @@ transform: scale(2.5, 2.5);
   text-decoration: none;
 }
 
-/* Features */
-#features {
+/* Capabilities */
+#capabilities {
   background-color: #0F2933;
   position: relative;
 }
