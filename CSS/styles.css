@@ -124,7 +124,7 @@ margin-top: 20px;
 }
 
 .carousel-item {
-  padding:3% 10%;
+  padding:5% 10%;
   background-color: #122e35;
   color: #fff;
   text-align: center;
@@ -227,6 +227,13 @@ margin: 20px 10px;
   #services {
     background-attachment: scroll;
   }
+.carousel-item {
+    min-height: 400px;
+    padding: 10% 7%;
+  }
+
+
+
 }
 
 /* Target devices smaller than 767px wide */
@@ -535,6 +542,7 @@ transform: scale(2.5, 2.5);
 
 .testimonial-Section {
   background-color: #0F2933;
+  height: auto;
 }
 
 
