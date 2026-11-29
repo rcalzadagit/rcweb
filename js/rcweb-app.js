@@ -5,7 +5,7 @@ const hero = document.querySelector(".hero");
 
 setTimeout(() => {
   hero.classList.add("show-second");
-}, 2000);
+}, 1000);
 
 
 
@@ -27,19 +27,19 @@ window.addEventListener("load", function() {
   setTimeout(function() {
     const img = document.getElementById("sliding-image");
     img.classList.add("slide-in");
-  }, 3000); 
+  }, 2000); 
 });
 
 
 //Sliding main heading and subheading appears after x seconds.    //
 window.addEventListener("load", function() {
   // Main heading slides in after 4 seconds
-  setTimeout(function() {
-    document.getElementById("main-heading").classList.add("slide-in");
-  }, 4000); 
+  // setTimeout(function() {
+  //   document.getElementById("main-heading").classList.add("slide-in");
+  // }, 3000); 
 
   // Subheading slides in a bit later, after 5 seconds
   setTimeout(function() {
     document.getElementById("sub-heading").classList.add("slide-in");
-  }, 5000); 
+  }, 3000); 
 });
