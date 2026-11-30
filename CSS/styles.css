@@ -129,7 +129,8 @@ margin-top: 20px;
   color: #fff;
   text-align: center;
   font-size: 1.5rem;
-  height: auto;
+  /* height: auto; */
+  min-height: 320px;
 }
 
 .page-item{
@@ -275,9 +276,7 @@ margin: 20px 10px;
     font-size: 0.875rem;
   }
 
- .testimonial-image {
-    width: 30%;
-  }
+
 
   .code-image {
   width: 20%;
@@ -540,13 +539,28 @@ transform: scale(2.5, 2.5);
   color: #ff5722;
 }
 
-.testimonial-Section {
+/* .testimonials-section {
   background-color: #0F2933;
   height: auto;
+} */
+
+/* By Copilot chat */
+#testimonials {
+  background-color: #122e35;
 }
 
+#testimonials {
+  min-height: 320px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+}
+/* End of Copilot chat */
 
-.testimonial-image {
+
+
+.testimonials-image {
   width: 15%;
   border-radius: 10px;
   border-style: double;
