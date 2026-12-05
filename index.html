@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -16,13 +16,13 @@
 <meta property="og:title" content="Nuno Galleon, LLC | Custom Websites, WordPress & Web Apps" />
 <meta property="og:description" content="Custom websites, WordPress solutions, and web apps built to grow your business. Fast performance, SEO structure, and reliable technical support." />
 <meta property="og:url" content="https://nunogalleon.com/" />
-<meta property="og:image" content="https://nunogalleon.com/images/Nuno-Galleon-LLC.png" />
+<meta property="og:image" content="https://nunogalleon.com/images/Nuno-Galleon-LLC.jpg" />
 
 <!-- Twitter / X Card -->
 <meta name="twitter:card" content="summary_large_image" />
 <meta name="twitter:title" content="Nuno Galleon, LLC | Custom Websites, WordPress & Web Apps" />
 <meta name="twitter:description" content="Custom websites, WordPress solutions, and web apps built to grow your business." />
-<meta name="twitter:image" content="https://nunogalleon.com/images/Nuno-Galleon-LLC.png" />
+<meta name="twitter:image" content="https://nunogalleon.com/images/Nuno-Galleon-LLC.jpg" />
     <!-- Favicon recommended dimensions 280x280 pixels or 512x512px -->
   <link rel="icon" href="favicon.ico">
   <!-- My  Fontawesome account-->
@@ -31,26 +31,23 @@
   <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;700;900&family=Ubuntu:wght@400;700&display=swap" rel="stylesheet">
   <link href="https://fonts.googleapis.com/css2?family=Merriweather&family=Montserrat&display=swap" rel="stylesheet">
   <!--  BOOSTRAP Site Styles -Direct on clasess link-->
-  <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css" integrity="sha384-JcKb8q3iqJ61gNV9KGb8thSsNjpSL0n8PARn9HuZOnIxN0hoP+VmmDGMN5t9UJ0Z" crossorigin="anonymous">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet" 
+   integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
   <!-- Local Styles -->
   <link rel="stylesheet" href="CSS/styles.css">
   <!-- BOOSTRAP Scripts for buttons -->
-  <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js" integrity="sha384-DfXdz2htPH0lsSSs5nCTpuj/zy4C+OGpamoFVy38MVBnE+IbbVYUew+OrCXaRkfj" crossorigin="anonymous"></script>
-  <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.1/dist/umd/popper.min.js" integrity="sha384-9/reFTGAW83EW2RDu2S0VKaIzap3H66lZH81PoYlFhbGU+6BZp6G7niu735Sk7lN" crossorigin="anonymous"></script>
-  <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js" integrity="sha384-B4gt1jrGC7Jh4AgTPSdUtOBvfO8shuf57BaghqFfPlYxofvL8/KUEfYiJOMMV+rV" crossorigin="anonymous"></script>
 
 </head>
 <body>
   <section class="hero" id="title">
     <div class="container-fluid">
       <!-- Nav Bar -->
-      <!-- <nav class="navbar navbar-expand-lg navbar-dark"> -->
         <nav class="navbar navbar-expand-lg bg-body-tertiary">
         <img class="code-image" src="images/nuno-galleon-Logo.png" alt="Nuno Galleon, LLC"> <a class="navbar-brand" href="#">NUNO GALLEON, LLC</a>
-        <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavDropdown" aria-controls="navbarNavDropdown" aria-expanded="false" aria-label="Toggle navigation">
           <span class="navbar-toggler-icon"></span>
         </button>
-        <div class="collapse navbar-collapse" id="navbarSupportedContent">
+        <div class="collapse navbar-collapse" id="navbarNavDropdown">
           <ul class="navbar-nav my-menu ml-auto ">
             <li class="nav-item">
               <a class="nav-link" href="#services">Services</a>
@@ -62,7 +59,7 @@
               <a class="nav-link" href="#projects">Projects</a>
             </li>
             <li class="nav-item">
-              <a class="nav-link" href="#footer">Contact</a>
+              <a class="nav-link" href="projects.html#contact">Contact</a>
             </li>
           </ul>
         </div>
@@ -93,7 +90,7 @@ Used Codeply to design and test with Boostrap4
 Added .carousel-item to CSS with Height: 500px
 Added 3 custom style Background color
 When using Controls, href must be same as Id -->
-    <div id="testimonial-carousel" class="carousel slide" data-ride="carousel">
+    <div id="testimonial-carousel" class="carousel slide" data-bs-ride="carousel">
       <div class="carousel-inner">
         <div class="carousel-item active container-fluid">
            <!-- Added container-fluid class -->
@@ -107,11 +104,11 @@ When using Controls, href must be same as Id -->
             we act as a practical technology partner so you can stay focused on running your business.</h3>
         </div>
       </div>
-      <a class="carousel-control-prev" href="#testimonial-carousel" role="button" data-slide="prev">
+      <a class="carousel-control-prev" href="#testimonial-carousel" role="button" data-bs-slide="prev">
         <span class="carousel-control-prev-icon" aria-hidden="true"></span>
         <span class="sr-only">Previous</span>
       </a>
-      <a class="carousel-control-next" href="#testimonial-carousel" role="button" data-slide="next">
+      <a class="carousel-control-next" href="#testimonial-carousel" role="button" data-bs-slide="next">
         <span class="carousel-control-next-icon" aria-hidden="true"></span>
         <span class="sr-only">Next</span>
       </a>
@@ -347,84 +344,7 @@ When using Controls, href must be same as Id -->
   </div>
 </section>
 
-  <!-- Call to Action -->
-  <!-- <section id="cta">
-<div class="container-fluid">
-    <h3 class="big-heading">ACADEMICS</h3>
-    <br>
-     <h4>》 Polytechnic University (NYU) - Master of Science; Telecommunications and Information Management</h4>
-    <br>
-     <h4>》 Devry Institute of Technology - Bachelor of Science; Information Technology</h4>
-     <br>
-     <h4>》 CompTia Certification - Network+</h4>
-     <br>
-     <h4>》 Web Development Bootcamp 2020 - Certificate</h4>
 
-    </div>
-  </section> -->
-
-<!-- <section id="core-competencies">
-<div class="container">
-<div class="box" id="one">Box 1</div>
-<div class="box" id="two">Box 2</div>
-</div>
-</section> -->
-
-
-  <!-- Footer -->
-  <footer id="footer">
-  <div class="container-fluid">
-    <!-- <h3><em>Email:</em></h3>
-<h3><a href="mailto:rcalzadany@gmail.com?subject=Web%20Services%20Inquiry">rcalzadany@gmail.com</a></h3> -->
-
-
-<script src="https://js-na2.hsforms.net/forms/embed/247668283.js" defer></script>
-<div class="hs-form-frame" data-region="na2" data-form-id="927ade3b-a451-44fb-be97-6c671772efd1" data-portal-id="247668283"></div>
-
-<!-- 
-    <h2>Web Services Inquiry</h2>
-<form action="mailto:rcalzadany@gmail.com?subject=Web%20Services%20Inquiry" method="post" enctype="text/plain" autocomplete="on">
-  <div class="form-trap" aria-hidden="true">
-    <label for="website">Website</label>
-    <input type="text" id="website" name="website" tabindex="-1" autocomplete="off">
-  </div>
-
-    <label for="name">Name</label>
-  <input type="text" id="name" name="name" required maxlength="100" autocomplete="name">
-
-    <label for="phone">Phone</label>
-  <input type="tel" id="phone" name="phone" required maxlength="25" pattern="[0-9()+. -]{7,25}" autocomplete="tel" title="Enter a valid phone number.">
-
-    <label for="email">Email</label>
-  <input type="email" id="email" name="email" required maxlength="254" autocomplete="email">
-
-    <label for="service">What service do you need?</label>
-    <select id="service" name="service" required>
-        <option value="">Select a service</option>
-        <option value="web-support">Web support</option>
-        <option value="new-design">New design</option>
-        <option value="website-maintenance">Website maintenance</option>
-        <option value="consultation">Consultation</option>
-        <option value="e-commerce">E-commerce</option>
-        <option value="other">Other</option>
-    </select>
-
-    <button type="submit">Submit</button>
-</form>
--->
-
-<!--<a href="https://www.facebook.com/raul.calzada.927" target="_blank"><i class="social-icons fab fa-facebook-square"></i></a>-->
-<a href="https://twitter.com/RaulCalzada" target="_blank"><i class="social-icons fab fa-twitter-square"></i></a>
-<a href="https://www.linkedin.com/in/raulcalzada/" target="_blank"><i class="social-icons fab fa-linkedin"></i></a>
-<!-- <i class="social-icons fab fa-instagram-square"></i> -->
-<!--<a href="mailto:rcalzadany@gmail.com"><i class="social-icons fas fa-envelope-square"></i></a>-->
-   <br></br>
-   <p>© Copyright <script type="text/javascript">
-      document.write(new Date().getFullYear());
-    </script> Nuno Galleon, LLC</p>
-
-
-  </footer>
 
   <a class="back-to-top" href="#title" aria-label="Scroll to top">
     <i class="fas fa-arrow-up" aria-hidden="true"></i>
@@ -434,7 +354,7 @@ When using Controls, href must be same as Id -->
 
 
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js" integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu" crossorigin="anonymous"></script>
-
 </body>
 
 </html>
+s
