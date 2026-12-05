@@ -10,7 +10,7 @@ body {
 }
 
 h2, h3, h4, h5, h6 {
-  font-family: "Monstserrat-Bold";
+  font-family: "Montserrat-Bold";
 
 }
 
@@ -142,8 +142,8 @@ padding-bottom: 50px;
   text-decoration-color: #ff5722;
 }
 
-#footer {
-  background-color: #a9dbf5;
+#contact {
+  background-color: #37c8d3;
   font-size: 3rem;
   color: #1a1919;
   padding: 10px 0;
@@ -222,7 +222,7 @@ margin: 20px 10px;
   }
 .carousel-item {
     min-height: 400px;
-    padding: 10% 7%;
+    padding: 15% 7%;
   }
 
 
@@ -460,7 +460,7 @@ transform: scale(2.5, 2.5);
 .nav-link {
   font-size: 1.5rem;
  color: #ffffff;
-  font-family: "Montseratt-Light";
+  font-family: "Montserrat-Light";
 }
 .nav-link:hover {
   color: #ffffff;
@@ -546,13 +546,13 @@ transform: scale(2.5, 2.5);
 /* End of Copilot chat */
 
 .carousel-item {
-  padding:5% 10%;
+  padding: 5% 10%;
   /* background-color: #122e35; */
   color: #fff;
   text-align: center;
   font-size: 1.5rem;
   /* height: auto; */
-  min-height: 320px;
+  min-height: 300px;
 }
 
 .testimonials-image {
@@ -585,7 +585,7 @@ transform: scale(2.5, 2.5);
 
 /* Footer css recommended by Gemini */
 .site-footer {
-  background-color: #111827;
+  background-color: #0F2933;
   color: #d1d5db;
   padding: 3rem 1.5rem;
   /* font-family: system-ui, -apple-system, sans-serif; */
