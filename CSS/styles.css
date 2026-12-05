@@ -147,6 +147,7 @@ padding-bottom: 50px;
   font-size: 3rem;
   color: #1a1919;
   padding: 10px 0;
+  min-height: 100vh;
 }
 
 
