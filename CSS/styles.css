@@ -51,6 +51,13 @@ margin-top: 20px;
   border-radius: 10px;
 }
 
+#about {
+  background-color: #122e35;
+  color: #ffffff;
+  padding: 20px 150px 90px 150px;
+text-align: left;
+}
+
 
 .myserv {
   text-align: left;
@@ -143,11 +150,12 @@ padding-bottom: 50px;
 }
 
 #contact {
-  background-color: #37c8d3;
+  background-color: #f4f6f7;
   font-size: 3rem;
   color: #1a1919;
   padding: 10px 0;
-  min-height: 100vh;
+
+  /* min-height: 100vh; */
 }
 
 
@@ -243,8 +251,27 @@ margin: 20px 10px;
     display: none; /* Hide standard navigation for a hamburger menu */
   }
 
-
+  #about {
+  background-color: #122e35;
+  color: #ffffff;
+  padding: 2px 20px 50px 20px;
+  text-align: left;
+  }
+h1 {
+  font-size: 2rem;
+  margin-bottom: 20px;
 }
+
+#privacy-policy {
+  font-size: 1.5rem;
+  text-align: left;
+  padding: 5%;
+
+} 
+}
+
+
+
 
 /* Mobile Responsiveness */
 /* CCS for screens below or equal to 480px wide */
@@ -259,17 +286,10 @@ margin: 20px 10px;
     display: none; /* Hide standard navigation for a hamburger menu */
   }
 
-
-  h1 {
-    font-size: 3.5rem;
-  } 
-
   
  p {
     font-size: 0.875rem;
   }
-
-
 
   .code-image {
   width: 20%;
@@ -278,7 +298,89 @@ margin: 20px 10px;
 
 }
 
+#post-heading {
+background-image: linear-gradient(
+    90deg,
+    rgba(10, 15, 25, 0.72) 0%,
+    rgba(10, 15, 25, 0.35) 60%,
+    rgba(10, 15, 25, 0.15) 100%
+  ), url("../images/Office-Bg.jpg");
+  /* min-height: 800px; */
+  padding: 10px;
+  /* height: auto; */
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  position: relative;
+}
 
+#post-content {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  box-sizing: border-box;
+  font-size: 1.125rem;
+  text-align: left;
+  padding: 2rem clamp(1rem, 5vw, 4rem) 6rem;
+}
+
+#post-content p,
+#post-content li {
+  font-size: 1.125rem;
+  line-height: 1.7;
+}
+
+@media (max-width: 480px) {
+  #post-content {
+    padding: 1.5rem 1rem 4rem;
+  }
+
+  #post-content p,
+  #post-content li {
+    font-size: 1rem;
+  }
+}
+
+#privacy {
+background-image: linear-gradient(
+    90deg,
+    rgba(10, 15, 25, 0.72) 0%,
+    rgba(10, 15, 25, 0.35) 60%,
+    rgba(10, 15, 25, 0.15) 100%
+  ), url("../images/Office-Bg.jpg");
+  /* min-height: 800px; */
+  padding: 10px;
+  /* height: auto; */
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  position: relative;
+}
+
+#privacy-policy {
+  font-size: 1.5rem;
+ /* color: #ffffff;  */
+  text-align: left;
+  padding: 2% 10% 10% 10%;
+
+}
+
+#pricing {
+  background-image: linear-gradient(
+    90deg,
+    rgba(10, 15, 25, 0.72) 0%,
+    rgba(10, 15, 25, 0.35) 60%,
+    rgba(10, 15, 25, 0.15) 100%
+  ), url("../images/Office-Bg.jpg");
+  /* min-height: 800px; */
+  padding: 0px;
+  /* height: auto; */
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  position: relative;
+}
+ 
   /* Title section */
 
 #title2 {
@@ -563,20 +665,14 @@ transform: scale(2.5, 2.5);
   margin: 20px;
 }
 
-/* Pricing section */
-#pricing {
-  padding: 100px;
-
-}
-
-.price-text {
+/* .price-text {
   font-size: 1.5rem;
   line-height: 1.5;
 }
 
 .pricing-column {
   padding: 3% 2%;
-}
+} */
 
 .row {
   justify-content: center;
@@ -703,3 +799,320 @@ margin: 0 0 0.5rem; /* Reduced from 1rem */
   font-size: 0.875rem;
   color: #9ca3af;
 }
+
+/* Blog Post catalog Styles */
+.main {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 3rem;
+  align-items: start;
+}
+
+/* h1 {
+  font-size: 5rem;
+
+} */
+
+/* footer  {
+  text-align: right;
+  color: rgb(224, 20, 64);
+    font-family: 'Poppins', cursive;
+} */
+/* .we {
+  color: rgb(49, 50, 51);
+} */
+/* .phone {
+  color: rgb(49, 50, 51);
+  text-align: left; 
+  
+} */
+
+hr {
+  border: 2px solid rgb(62, 194, 150);
+  margin-top: 20px;
+  margin-bottom: 10px;
+}
+
+/* .copyright {
+  color: rgb(26, 27, 27);
+  text-align: center; 
+  font-size: 12px;
+} */
+
+.tile-image {
+  height: 340px;
+  float: left;
+  /* margin-right: 50px; */
+  margin-bottom: 40px;
+  border-radius: 10px;
+}
+
+.card img:hover {
+  transform: scale3d(1.1, 1.1, 1 );
+  transition: 1s ease-out;
+  border-radius: 10px;
+}
+
+.card {
+  width: 100%;
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+.left {
+  float: none;
+}
+
+.right {
+  float: none;
+}
+
+.creative {
+  color: rgb(8, 167, 159);
+}
+
+
+/*Blog main Mobile Responsiveness */
+/* CCS for screens below or equal to 680px wide */
+@media (max-width: 680px) {
+  /* .logo {
+    width: 250px;
+  } */
+
+  h1 {
+    font-size: 3.5rem;
+    text-align: center;
+  }
+
+  .card {
+    width: 100%;
+    display: block;
+    margin-bottom: 30px;
+    text-align: justify;
+  }
+
+  .main {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+
+  .card img {
+    margin-bottom: 10px;
+    width: 100%;
+    display: inline;
+    object-fit: cover;
+
+  
+  } 
+  /* 
+  .phone {
+  color: rgb(49, 50, 51);
+  text-align: center; 
+  
+}
+
+  footer {
+    text-align: center;
+    font-size: 1rem;
+  } */
+}
+
+/* Gemini Blog Post Styles */
+
+.ng-blog-article {
+    --ng-teal-dark: #0b3d44;
+    --ng-teal-mid: #115e69;
+    --ng-teal-soft: #e6f4f5;
+    --ng-text-main: #1e293b;
+    --ng-text-muted: #475569;
+    --ng-border: #cbd5e1;
+    --ng-white: #ffffff;
+
+    max-width: 820px;
+    margin: 2rem auto;
+    padding: 2.5rem 2rem;
+    background-color: var(--ng-white);
+    color: var(--ng-text-main);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+    line-height: 1.7;
+    border-radius: 12px;
+    border-top: 6px solid var(--ng-teal-dark);
+    box-shadow: 0 8px 24px rgba(11, 61, 68, 0.08);
+  }
+
+  .ng-blog-header {
+    margin-bottom: 2rem;
+    padding-bottom: 1.5rem;
+    border-bottom: 1px solid var(--ng-border);
+  }
+
+  .ng-blog-eyebrow {
+    display: inline-block;
+    background-color: var(--ng-teal-soft);
+    color: var(--ng-teal-dark);
+    font-size: 0.8rem;
+    font-weight: 700;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    padding: 0.35rem 0.85rem;
+    border-radius: 999px;
+    margin-bottom: 0.85rem;
+  }
+
+  .ng-blog-header h1 {
+    font-size: clamp(1.75rem, 3.5vw, 2.35rem);
+    line-height: 1.22;
+    color: var(--ng-teal-dark);
+    margin: 0 0 0.75rem;
+    font-weight: 800;
+  }
+
+  .ng-blog-meta {
+    font-size: 0.9rem;
+    color: var(--ng-text-muted);
+    margin: 0;
+  }
+
+  .ng-blog-article p {
+    margin: 0 0 1.25rem;
+    font-size: 1.03rem;
+  }
+
+  .ng-blog-article h2 {
+    font-size: 1.4rem;
+    color: var(--ng-teal-dark);
+    margin: 2.25rem 0 0.85rem;
+    padding-left: 0.75rem;
+    border-left: 4px solid var(--ng-teal-mid);
+    line-height: 1.3;
+  }
+
+  .ng-tier-card {
+    background-color: #f8fbfb;
+    border: 1px solid #d5e6e8;
+    border-radius: 8px;
+    padding: 1.25rem 1.5rem;
+    margin: 1.25rem 0;
+  }
+
+  .ng-tier-card h3 {
+    font-size: 1.15rem;
+    color: var(--ng-teal-dark);
+    margin: 0 0 0.65rem;
+  }
+
+  .ng-tier-card ul {
+    margin: 0;
+    padding-left: 1.25rem;
+  }
+
+  .ng-tier-card li {
+    margin-bottom: 0.45rem;
+  }
+
+  .ng-tier-card li:last-child {
+    margin-bottom: 0;
+  }
+
+  .ng-blog-article ul.ng-clean-list {
+    margin: 0 0 1.5rem;
+    padding-left: 1.35rem;
+  }
+
+  .ng-blog-article ul.ng-clean-list li {
+    margin-bottom: 0.55rem;
+  }
+
+  .ng-blog-article a {
+    color: var(--ng-teal-mid);
+    font-weight: 600;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+  }
+
+  .ng-blog-article a:hover {
+    color: var(--ng-teal-dark);
+  }
+
+  .ng-blog-cta {
+    background-color: var(--ng-teal-dark);
+    color: var(--ng-white);
+    padding: 2rem;
+    border-radius: 10px;
+    margin-top: 2.5rem;
+    text-align: center;
+  }
+
+  .ng-blog-cta h2 {
+    color: var(--ng-white);
+    border-left: none;
+    padding-left: 0;
+    margin: 0 0 0.75rem;
+  }
+
+  .ng-blog-cta p {
+    color: #dbecef;
+    max-width: 600px;
+    margin: 0 auto 1.5rem;
+  }
+
+  .ng-cta-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.85rem;
+    justify-content: center;
+  }
+
+  .ng-btn-primary,
+  .ng-btn-outline {
+    display: inline-block;
+    padding: 0.75rem 1.5rem;
+    border-radius: 6px;
+    font-weight: 700;
+    font-size: 0.95rem;
+    text-decoration: none !important;
+    transition: background-color 0.2s ease, color 0.2s ease;
+  }
+
+  .ng-btn-primary {
+    background-color: var(--ng-white);
+    color: var(--ng-teal-dark) !important;
+  }
+
+  .ng-btn-primary:hover {
+    background-color: var(--ng-teal-soft);
+  }
+
+  .ng-btn-outline {
+    border: 2px solid var(--ng-white);
+    color: var(--ng-white) !important;
+    background-color: transparent;
+  }
+
+  .ng-btn-outline:hover {
+    background-color: rgba(255, 255, 255, 0.14);
+  }
+
+  @media (max-width: 600px) {
+    .ng-blog-article {
+      margin: 1rem;
+      padding: 1.5rem 1.25rem;
+    }
+
+    .ng-blog-cta {
+      padding: 1.5rem 1.25rem;
+    }
+  }
+
+  @media (max-width: 480px) {
+    .ng-blog-article {
+      margin: 0.5rem;
+      padding: 1rem 0.75rem;
+    }
+
+    .ng-blog-cta {
+      padding: 1rem 0.75rem;
+    }
+  }
+  /* End of Blog Styles from Gemini */
+  
