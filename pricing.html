@@ -1,0 +1,479 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Nuno Galleon | Pricing</title>
+  <meta name="description" content="Meet Raúl, the developer behind Nuno Galleon. Discover custom web development, WordPress solutions, cloud infrastructure, SEO, and practical technology for growing businesses.">
+    <!-- Favicon recommended dimensions 280x280 pixels or 512x512px -->
+  <link rel="icon" href="favicon.ico">
+  <!-- My  Fontawesome account - Not Free anymore-->
+  <script src="https://kit.fontawesome.com/44b0e38bae.js" crossorigin="anonymous"></script>
+  <!--  google fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;700;900&family=Ubuntu:wght@400;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Merriweather&family=Montserrat&display=swap" rel="stylesheet">
+  <!--  BOOSTRAP Site Styles -Direct on clasess link-->
+   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet" 
+   integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+  <!-- Local Styles -->
+  <link rel="stylesheet" href="CSS/styles.css">
+  <style>
+    :root {
+      --bg-page: #f8fafc;
+      --bg-card: #ffffff;
+      --text-main: #0f172a;
+      --text-muted: #475569;
+      --primary: #2563eb;
+      --primary-hover: #1d4ed8;
+      --accent-bg: #eff6ff;
+      --border: #e2e8f0;
+      --radius: 12px;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+      background-color: var(--bg-page);
+      color: var(--text-main);
+      line-height: 1.6;
+    }
+
+    .container {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    /* Hero Section */
+    .pricing-hero {
+      text-align: center;
+      padding: 72px 20px 48px;
+      max-width: 760px;
+      margin: 0 auto;
+    }
+
+    .eyebrow {
+      display: inline-block;
+      background: var(--accent-bg);
+      color: var(--primary);
+      font-weight: 600;
+      font-size: 0.85rem;
+      padding: 6px 14px;
+      border-radius: 999px;
+      margin-bottom: 16px;
+      letter-spacing: 0.03em;
+      text-transform: uppercase;
+    }
+
+    .pricing-hero h1 {
+      font-size: clamp(2rem, 4vw, 2.75rem);
+      line-height: 1.2;
+      margin-bottom: 16px;
+      font-weight: 800;
+    }
+
+    .pricing-hero p {
+      font-size: 1.125rem;
+      color: var(--text-muted);
+    }
+
+    /* Pricing Grid */
+    .pricing-grid {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 24px;
+      justify-content: center;
+      margin-bottom: 64px;
+    }
+
+    .pricing-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 32px 28px;
+      flex: 1 1 310px;
+      max-width: 360px;
+      display: flex;
+      flex-direction: column;
+      position: relative;
+      box-shadow: 0 4px 12px rgba(15, 23, 42, 0.04);
+    }
+
+    .pricing-card.featured {
+      border: 2px solid var(--primary);
+      box-shadow: 0 12px 28px rgba(37, 99, 235, 0.12);
+    }
+
+    .badge {
+      position: absolute;
+      top: -13px;
+      right: 24px;
+      background: var(--primary);
+      color: #ffffff;
+      font-size: 0.75rem;
+      font-weight: 700;
+      padding: 4px 12px;
+      border-radius: 999px;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+    }
+
+    .tier-name {
+      font-size: 1.25rem;
+      font-weight: 700;
+      margin-bottom: 6px;
+    }
+
+    .tier-subtitle {
+      font-size: 0.925rem;
+      color: var(--text-muted);
+      margin-bottom: 20px;
+      min-height: 44px;
+    }
+
+    .price-range {
+      font-size: 2rem;
+      font-weight: 800;
+      color: var(--text-main);
+      margin-bottom: 4px;
+    }
+
+    .price-note {
+      font-size: 0.85rem;
+      color: var(--text-muted);
+      margin-bottom: 24px;
+      padding-bottom: 20px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .feature-list {
+      list-style: none;
+      margin-bottom: 28px;
+      flex-grow: 1;
+    }
+
+    .feature-list li {
+      position: relative;
+      padding-left: 26px;
+      margin-bottom: 12px;
+      font-size: 0.95rem;
+      color: var(--text-main);
+    }
+
+    .feature-list li::before {
+      content: "✓";
+      position: absolute;
+      left: 0;
+      color: var(--primary);
+      font-weight: 700;
+    }
+
+    .btn {
+      display: inline-block;
+      text-align: center;
+      text-decoration: none;
+      font-weight: 600;
+      padding: 13px 20px;
+      border-radius: 8px;
+      transition: background-color 0.2s ease, transform 0.1s ease;
+    }
+
+    .btn-primary {
+      background: var(--primary);
+      color: #ffffff;
+    }
+
+    .btn-primary:hover {
+      background: var(--primary-hover);
+    }
+
+    .btn-outline {
+      border: 1px solid var(--border);
+      color: var(--text-main);
+      background: #ffffff;
+    }
+
+    .btn-outline:hover {
+      background: #f1f5f9;
+    }
+
+    /* Explanation Section */
+    .how-it-works {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 40px 32px;
+      margin-bottom: 64px;
+    }
+
+    .how-it-works h2 {
+      font-size: 1.65rem;
+      margin-bottom: 12px;
+    }
+
+    .how-it-works > p {
+      color: var(--text-muted);
+      margin-bottom: 28px;
+      max-width: 780px;
+    }
+
+    .factors-grid {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 24px;
+    }
+
+    .factor-item {
+      flex: 1 1 260px;
+      background: var(--bg-page);
+      padding: 20px;
+      border-radius: 8px;
+    }
+
+    .factor-item h3 {
+      font-size: 1.05rem;
+      margin-bottom: 8px;
+      color: var(--text-main);
+    }
+
+    .factor-item p {
+      font-size: 0.925rem;
+      color: var(--text-muted);
+    }
+
+    /* Bottom Quote CTA Banner */
+    .cta-banner {
+      background: var(--text-main);
+      color: #ffffff;
+      border-radius: var(--radius);
+      padding: 48px 32px;
+      text-align: center;
+      margin-bottom: 72px;
+    }
+
+    .cta-banner h2 {
+      font-size: clamp(1.5rem, 3vw, 2rem);
+      margin-bottom: 12px;
+    }
+
+    .cta-banner p {
+      color: #cbd5e1;
+      max-width: 620px;
+      margin: 0 auto 28px;
+      font-size: 1.05rem;
+    }
+
+    .cta-banner .btn-primary {
+      padding: 15px 32px;
+      font-size: 1.05rem;
+    }
+  </style>
+</head>
+<body>
+<section id="pricing">
+   <div class="container-fluid">
+
+      <!-- Nav Bar -->
+<nav class="navbar navbar-expand-lg bg-body-tertiary">
+      <img class="code-image" src="images/nuno-galleon-Logo.png"> <a class="navbar-brand" href="index.html">NUNO GALLEON, LLC</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavDropdown" aria-controls="navbarNavDropdown" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNavDropdown">
+      <ul class="navbar-nav my-menu ml-auto">
+        <li class="nav-item">
+          <a class="nav-link" aria-current="page" href="index.html">Home</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="index.html#services">Services</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="index.html#capabilities">Capabilities</a>
+        </li>
+
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+            Company
+          </a>
+          <ul class="dropdown-menu">
+             <li><a class="dropdown-item" href="about.html#about">About</a></li>
+            <li><a class="dropdown-item" href="contact.html#contact">Contact</a></li>
+            <li><a class="dropdown-item" href="blog.html#blog">Blog</a></li>
+            <li><a class="dropdown-item" href="ng-privacy.html#privacy">Privacy</a></li>
+          </ul>
+        </li>
+      </ul>
+    </div>
+   </nav>
+   </div>
+</section>
+
+
+
+  <!-- Hero -->
+  <header class="pricing-hero">
+    <span class="eyebrow">Transparent Pricing</span>
+    <h2>Honest Website Pricing Built Around Your Business Goals</h2>
+    <p>
+      Whether you need a rapid AI-accelerated launch or a fully custom-coded web application,
+      you only pay for the engineering, strategy, and features your business actually needs.
+    </p>
+  </header>
+
+  <main class="container">
+
+    <!-- 3 Pricing Tiers -->
+    <section class="pricing-grid" aria-label="Website Packages">
+
+      <!-- Tier 1 -->
+      <article class="pricing-card">
+        <h2 class="tier-name">Starter / AI Prototype</h2>
+        <p class="tier-subtitle">Best for testing a new idea, simple landing pages, or ultra-tight budgets.</p>
+        <div class="price-range">$250 – $500</div>
+        <p class="price-note">Typical timeline: 3 – 5 days</p>
+        <ul class="feature-list">
+          <li>AI-generated 1–3 page layout setup</li>
+          <li>Basic mobile responsiveness check</li>
+          <li>Domain connection & SSL configuration</li>
+          <li>Standard contact form integration</li>
+          <li>Essential launch-ready deployment</li>
+        </ul>
+        <a href="contact.html#contact" class="btn btn-outline">Request Starter Quote</a>
+      </article>
+
+      <!-- Tier 2 (Most Popular) -->
+      <article class="pricing-card featured">
+        <span class="badge">Best Value for Small Business</span>
+        <h2 class="tier-name">AI-Accelerated Pro</h2>
+        <p class="tier-subtitle">Fast launch speed combined with real developer refinement, SEO, and reliability.</p>
+        <div class="price-range">$800 – $3,500</div>
+        <p class="price-note">Typical timeline: 1 – 2 weeks</p>
+        <ul class="feature-list">
+          <li>AI-assisted build hardened by a developer</li>
+          <li>Clean, custom-tuned HTML/CSS/JS code</li>
+          <li>Full mobile & cross-browser optimization</li>
+          <li>Technical SEO & fast page-speed tuning</li>
+          <li>Custom forms, booking, or analytics setup</li>
+        </ul>
+        <a href="contact.html#contact" class="btn btn-primary">Get a Custom Quote</a>
+      </article>
+
+      <!-- Tier 3 -->
+      <article class="pricing-card">
+        <h2 class="tier-name">Custom Architecture</h2>
+        <p class="tier-subtitle">Built from scratch for established brands, e-commerce, and custom web apps.</p>
+        <div class="price-range">$3,500 – $15,000+</div>
+        <p class="price-note">Typical timeline: 3 – 8+ weeks</p>
+        <ul class="feature-list">
+          <li>100% manually coded custom architecture</li>
+          <li>Bespoke UI/UX tailored to your brand</li>
+          <li>Databases, user logins & API integrations</li>
+          <li>Advanced security & zero template bloat</li>
+          <li>Scalable foundation built for long-term growth</li>
+        </ul>
+        <a href="contact.html#contact" class="btn btn-outline">Discuss Custom Project</a>
+      </article>
+
+    </section>
+
+    <!-- How Pricing Works Explanation -->
+    <section class="how-it-works">
+      <h2>How Our Pricing Works: AI vs. Custom Code</h2>
+      <p>
+        AI tools can generate a rough website layout in minutes—but turning that draft into a fast,
+        secure, Google-friendly business asset takes real engineering. Here is how we determine your exact project quote:
+      </p>
+
+      <div class="factors-grid">
+        <div class="factor-item">
+          <h3>1. Build Approach</h3>
+          <p>
+            Using AI to accelerate boilerplate code lowers your upfront cost. When your project requires custom logic, unique branding, or zero-bloat performance, manual coding delivers superior control.
+          </p>
+        </div>
+        <div class="factor-item">
+          <h3>2. Page Count & Content</h3>
+          <p>
+            A focused 3-page service site costs far less than a 15-page site with custom copywriting, photo optimization, and structured local SEO landing pages.
+          </p>
+        </div>
+        <div class="factor-item">
+          <h3>3. Functional Features</h3>
+          <p>
+            Standard free contact forms are included in every tier. Advanced features like CRM integrations, payment processing, client portals, booking engines, or custom databases are scoped transparently upfront.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Call to Action -->
+    <section class="cta-banner">
+      <h2>Not Sure Which Option Fits Your Budget?</h2>
+      <p>
+        Tell us a little about your business and what you want your website to accomplish.
+        We'll recommend the most cost-effective approach and send a clear, no-obligation quote within 24 hours.
+      </p>
+      <a href="contact.html#contact" class="btn btn-primary">Request Your Free Quote</a>
+    </section>
+  </main>
+  <!-- Footer recommended by Gemini -->
+<footer class="site-footer">
+  <div class="footer-container">
+    
+    <!-- Brand / About Column -->
+    <div class="footer-col footer-brand">
+      <h3>NUNO GALLEON, LLC</h3>
+      <p>Custom Websites & Web Apps Built to Grow Your Business</p>
+      <div class="social-links">
+        <a href="https://x.com/RaulCalzada" target="_blank" aria-label="X (Twitter)">X</a>
+        <a href="https://github.com/rcalzadagit" target="_blank" aria-label="GitHub">GitHub</a>
+        <a href="https://www.linkedin.com/in/raulcalzada" target="_blank" aria-label="LinkedIn">LinkedIn</a>
+      </div>
+    </div>
+
+    <!-- Navigation Column 1 -->
+    <div class="footer-col">
+      <h4>Services</h4>
+      <ul>
+        <li><a href="index.html#services">Service</a></li>
+        <li><a href="pricing.html">Pricing</a></li>
+       
+      </ul>
+    </div>
+
+    <!-- Navigation Column 2 -->
+    <div class="footer-col">
+      <h4>Company</h4>
+      <ul>
+        <li><a href="about.html#about">About Us</a></li>
+        <li><a href="blog.html">Blog</a></li>
+        <li><a href="contact.html#contact">Contact</a></li>
+      </ul>
+    </div>
+
+    <!-- Navigation Column 3 -->
+    <div class="footer-col">
+      <h4>Legal</h4>
+      <ul>
+         <li><a href="ng-privacy.html#privacy">Privacy</a></li>
+
+      </ul>
+    </div>
+
+  </div>
+<!-- Centered Copyright Bottom Bar -->
+  <div class="footer-bottom">
+    <p>© Copyright <script type="text/javascript">
+      document.write(new Date().getFullYear());
+    </script> Nuno Galleon, LLC</p>
+  </div>
+</footer>
+<!-- Footer recommended by Gemini end -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js" integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu" crossorigin="anonymous"></script>
+</body>
+</html>
