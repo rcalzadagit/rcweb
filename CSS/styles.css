@@ -200,6 +200,14 @@ margin: 20px 10px;
   margin-top: 18px;
 }
 
+/* Hide the back-to-top button on mobile screens 768 or 576*/
+@media (max-width: 576px) {
+  .back-to-top {
+    display: none !important;
+  }
+}
+
+
 /* Mobile Screens Gemini's CSS for the footer section */
 @media (max-width: 768px) {
   .footer-col {
