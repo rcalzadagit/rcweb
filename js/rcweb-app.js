@@ -43,3 +43,27 @@ window.addEventListener("load", function() {
     document.getElementById("sub-heading").classList.add("slide-in");
   }, 3000); 
 });
+
+// Background Sound Toggle//
+document.addEventListener('DOMContentLoaded', () => {
+  const audio = document.getElementById('bg-audio');
+  const toggleBtn = document.getElementById('sound-toggle');
+  console.log('Sound init:', { audio, toggleBtn });
+  if (!audio || !toggleBtn) return;
+
+  toggleBtn.addEventListener('click', async () => {
+    console.log('Toggle clicked, paused:', audio.paused);
+    try {
+      if (audio.paused) {
+        await audio.play();
+        toggleBtn.textContent = '🔊 Sound On';
+      } else {
+        audio.pause();
+        toggleBtn.textContent = '🔇 Sound Off';
+      }
+    } catch (err) {
+      console.error('Audio play error:', err);
+      toggleBtn.textContent = '⚠️ Audio Error';
+    }
+  });
+});
